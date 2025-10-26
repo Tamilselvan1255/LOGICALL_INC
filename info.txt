@@ -1,0 +1,60 @@
+Backend Coding Round Project: Favorite Movies & TV Shows API
+
+Problem Statement
+Build a simple RESTful backend service that allows users to manage a list of their favorite movies and TV shows. The service should support adding new entries, viewing entries with pagination, editing entries, and deleting entries. Each entry should store details such as title, type (Movie/TV Show), director, budget, location, duration, and year/time.
+
+Requirements
+Core Features
+
+1. Add New Entry
+Provide an API endpoint to add a new favorite movie or TV show.
+Required fields: Title, Type (Movie/TV Show), Director, Budget, Location, Duration, Year/Time.
+
+2. List Entries
+Provide an API endpoint to list all entries, supporting simple pagination (e.g., page and limit query parameters).
+Each entry should include all the details.
+
+3. Edit Entry
+Provide an API endpoint to update an existing entry by its ID.
+
+4. Delete Entry
+Provide an API endpoint to delete an entry by its ID.
+
+Technology Stack
+⦁	Backend Framework: Node.js with Express
+⦁	Database: MySQL
+⦁	ORM: Any (e.g., Prisma, Sequelize, TypeORM)
+⦁	Schema Validation: Any (e.g., Zod, Joi, Yup)
+
+Functional Expectations
+⦁	All endpoints must validate input data (e.g., required fields, correct types).
+⦁	Use an ORM for database access and migrations.
+⦁	Seed the database with sample data (at least 2 movies and 2 TV shows).
+⦁	Well-structured project code with clear organization.
+
+Bonus (Optional)
+⦁	Add a simple search endpoint to filter entries by title.
+
+Submission Guidelines
+⦁	Host code on GitHub or any public git repository.
+
+Provide a README with:
+⦁	Setup instructions (how to install dependencies, configure the database, and run the server).
+⦁	Database schema/migration instructions.
+⦁	Sample seed data description.
+
+Evaluation Criteria
+⦁	Code Quality: Structure, readability, maintainability.
+⦁	Functionality: All core requirements met.
+⦁	Best Practices: Use of modern libraries and patterns.
+⦁	Documentation: Clarity of README and setup instructions.
+
+Sample API Endpoints
+⦁	POST /api/entries – Add a new movie/TV show
+⦁	GET /api/entries?page=1&limit=10 – List entries with pagination
+⦁	PUT /api/entries/:id – Edit details of an entry
+⦁	DELETE /api/entries/:id – Delete an entry
+
+You do not need to build any frontend or authentication. Focus on clear, working APIs with validation and a clean codebase.
+
+
